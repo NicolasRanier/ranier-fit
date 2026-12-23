@@ -3,6 +3,14 @@
 
 Projeto de uma calculadora de Índice de Massa Corporal (IMC), com interface moderna, responsiva e interativa, desenvolvido durante meus estudos de JavaScript no DevClub.
 
+## 📸 Preview do projeto
+
+![RanierFit](./assets/previw-ranier.fit.png)
+
+## 🌐 Acesse o projeto
+
+https://nicolasranier.github.io/ranier-fit/
+
 ## 🚀 Funcionalidades
 
 - Cálculo automático do IMC.
