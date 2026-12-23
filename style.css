@@ -1,0 +1,535 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f0f4f1;
+    color: #172c21;
+    min-height: 100vh;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+
+/* ==============================
+   CABEÇALHO
+================================ */
+
+.header {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: #24865a;
+}
+
+.header-text {
+    font-size: 12px;
+    color: #68766e;
+}
+
+
+/* ==============================
+   CONTEÚDO PRINCIPAL
+================================ */
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px 24px 32px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* ==============================
+   INTRODUÇÃO
+================================ */
+
+.intro {
+    margin-bottom: 8px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #68766e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   CARDS
+================================ */
+
+.card {
+    background-color: #ffffff;
+    padding: 26px;
+    border-radius: 20px;
+    border: 1px solid #e4ebe6;
+
+    box-shadow: 0 4px 20px rgba(23, 44, 33, 0.03);
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+
+/* ==============================
+   CAMPOS DE INFORMAÇÕES
+================================ */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-bottom: 18px;
+    min-width: 0;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+
+    background-color: #f8faf8;
+    border: 1px solid #dce5de;
+    border-radius: 9px;
+
+    color: #172c21;
+    font-size: 14px;
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.input-group input::placeholder {
+    color: #9aa69e;
+}
+
+.input-group input:focus {
+    border-color: #24865a;
+    box-shadow: 0 0 0 3px rgba(36, 134, 90, 0.10);
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+
+/* ==============================
+   BOTÃO DE CALCULAR
+================================ */
+
+#btn-calcular {
+    width: 100%;
+    height: 50px;
+
+    background-color: #24865a;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#btn-calcular:hover {
+    background-color: #1b704a;
+}
+
+#btn-calcular:active {
+    transform: scale(0.98);
+}
+
+#mensagem-erro {
+    color: #dc2626;
+    font-size: 12px;
+}
+
+#mensagem-erro:not(:empty) {
+    margin-top: 12px;
+}
+
+
+/* ==============================
+   CABEÇALHO DO RESULTADO
+================================ */
+
+.resultado-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+}
+
+.resultado-header h2 {
+    margin-bottom: 0;
+}
+
+#btn-limpar {
+    width: 36px;
+    height: 36px;
+
+    border: 1px solid #e4ebe6;
+    border-radius: 8px;
+
+    background-color: #f8faf8;
+    color: #68766e;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#btn-limpar:hover {
+    color: #24865a;
+    background-color: #eaf4ee;
+}
+
+#mensagem-resultado {
+    font-size: 13px;
+    color: #68766e;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   RESULTADO PRINCIPAL
+================================ */
+
+.resultado-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding: 26px 0;
+}
+
+.resultado-texto p {
+    font-size: 12px;
+    color: #68766e;
+}
+
+#valor-imc {
+    font-size: 54px;
+    font-weight: 800;
+    letter-spacing: -2px;
+
+    margin: 6px 0;
+}
+
+#classificacao {
+    color: #24865a;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   PERSONAGEM
+================================ */
+
+#personagem {
+    width: 85px;
+    height: 110px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+/* ==============================
+   BARRA DE CLASSIFICAÇÃO
+================================ */
+
+.escala-imc {
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.barra-imc {
+    position: relative;
+
+    display: flex;
+    gap: 4px;
+
+    width: 100%;
+    height: 10px;
+}
+
+.faixa {
+    flex: 1;
+    border-radius: 5px;
+}
+
+/* Cores das classificações */
+
+.abaixo {
+    background-color: #60a5fa;
+}
+
+.adequado {
+    background-color: #4ade80;
+}
+
+.sobrepeso {
+    background-color: #facc15;
+}
+
+.obesidade-1 {
+    background-color: #fb923c;
+}
+
+.obesidade-2 {
+    background-color: #f87171;
+}
+
+.obesidade-3 {
+    background-color: #dc2626;
+}
+
+
+/* Indicador móvel da barra */
+
+#indicador {
+    position: absolute;
+
+    top: -12px;
+    left: 0;
+
+    width: 0;
+    height: 0;
+
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 8px solid #172c21;
+
+    transform: translateX(-50%);
+
+    visibility: hidden;
+    transition: left 0.4s ease;
+}
+
+
+/* Valores abaixo da barra */
+
+.escala-valores {
+    position: relative;
+    height: 18px;
+    margin-top: 8px;
+
+    font-size: 11px;
+    color: #68766e;
+}
+
+.escala-valores span {
+    position: absolute;
+    transform: translateX(-50%);
+}
+
+.escala-valores span:nth-child(1) {
+    left: 16.67%;
+}
+
+.escala-valores span:nth-child(2) {
+    left: 33.33%;
+}
+
+.escala-valores span:nth-child(3) {
+    left: 50%;
+}
+
+.escala-valores span:nth-child(4) {
+    left: 66.67%;
+}
+
+.escala-valores span:nth-child(5) {
+    left: 83.33%;
+}
+
+
+/* ==============================
+   RESUMO DAS INFORMAÇÕES
+================================ */
+
+.resumo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border-top: 1px solid #e4ebe6;
+    padding-top: 20px;
+}
+
+.resumo div {
+    padding: 4px 0;
+}
+
+.resumo div:last-child {
+    border-left: 1px solid #e4ebe6;
+    padding-left: 24px;
+}
+
+.resumo p {
+    font-size: 12px;
+    color: #68766e;
+    margin-bottom: 6px;
+}
+
+.resumo h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   SOBRE O IMC
+================================ */
+
+.sobre-imc h2 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.sobre-imc p {
+    font-size: 13px;
+    color: #68766e;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   RODAPÉ
+================================ */
+
+footer {
+    text-align: center;
+    padding: 10px 20px 28px;
+
+    font-size: 11px;
+    color: #68766e;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   ACESSIBILIDADE
+================================ */
+
+button:focus-visible {
+    outline: 3px solid #24865a;
+    outline-offset: 3px;
+}
+
+
+/* ==============================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 22px 16px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .header-text {
+        font-size: 10px;
+    }
+
+    .container {
+        padding: 12px 16px 24px;
+        gap: 16px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .intro p {
+        font-size: 13px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .input-row {
+        gap: 12px;
+    }
+
+    #valor-imc {
+        font-size: 46px;
+    }
+
+    #personagem {
+        width: 65px;
+        height: 90px;
+    }
+
+    .resultado-texto p {
+        font-size: 11px;
+    }
+
+    .resumo h4 {
+        font-size: 18px;
+    }
+
+    .resumo div:last-child {
+        padding-left: 16px;
+    }
+}

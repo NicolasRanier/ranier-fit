@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RanierFit | Calculadora de IMC</title>
+
+    <link rel="stylesheet" href="./style.css">
+   
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="logo">
+            Ranier<span>Fit</span>
+        </div>
+
+        <span class="header-text">
+            Saúde & bem-estar
+        </span>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container">
+
+        <!-- Introdução -->
+        <section class="intro">
+            <h1>Conheça seu IMC.</h1>
+
+            <p>
+                Calcule seu Índice de Massa Corporal
+                de forma simples e rápida.
+            </p>
+        </section>
+
+        <!-- Informações do usuário -->
+        <section class="card">
+
+            <h2>Suas informações</h2>
+
+            <!-- Campo de nome -->
+            <div class="input-group">
+                <label for="nome">Seu nome</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                >
+            </div>
+
+            <div class="input-row">
+
+                <!-- Campo de peso -->
+                <div class="input-group">
+                    <label for="peso">Peso (kg)</label>
+
+                    <input
+                        type="number"
+                        id="peso"
+                        placeholder="Ex.: 75"
+                        min="0"
+                        step="any"
+                    >
+                </div>
+
+                <!-- Campo de altura -->
+                <div class="input-group">
+                    <label for="altura">Altura (m)</label>
+
+                    <input
+                        type="number"
+                        id="altura"
+                        placeholder="Ex.: 1.75"
+                        min="0"
+                        step="any"
+                    >
+                </div>
+
+            </div>
+
+            <!-- Botão de calcular -->
+            <button type="button" id="btn-calcular">
+                Calcular meu IMC
+            </button>
+
+            <!-- Mensagem de erro -->
+            <p id="mensagem-erro" aria-live="polite"></p>
+
+        </section>
+
+        <!-- Resultado do IMC -->
+        <section class="card resultado">
+
+            <div class="resultado-header">
+
+                <h2 id="saudacao">Seu resultado</h2>
+
+                <!-- Botão de limpar -->
+                <button
+                    type="button"
+                    id="btn-limpar"
+                    aria-label="Limpar informações"
+                >
+                    &#8635;
+                </button>
+
+            </div>
+
+            <p id="mensagem-resultado">
+                Preencha suas informações para começar.
+            </p>
+
+            <!-- Valor e classificação -->
+            <div class="resultado-principal">
+
+                <div class="resultado-texto">
+
+                    <p>Seu Índice de Massa Corporal</p>
+
+                    <h3 id="valor-imc">--</h3>
+
+                    <span id="classificacao">
+                        Aguardando cálculo
+                    </span>
+
+                </div>
+
+                <!-- Personagem ilustrativo -->
+                <img
+                    id="personagem"
+                    src="./assets/personagem.svg"
+                    alt="Ilustração de uma pessoa"
+                >
+
+            </div>
+
+            <!-- Barra de classificação -->
+            <div class="escala-imc">
+
+                <div class="barra-imc">
+
+                    <!-- Indicador móvel -->
+                    <div id="indicador"></div>
+
+                    <!-- Faixas coloridas -->
+                    <div class="faixa abaixo"></div>
+                    <div class="faixa adequado"></div>
+                    <div class="faixa sobrepeso"></div>
+                    <div class="faixa obesidade-1"></div>
+                    <div class="faixa obesidade-2"></div>
+                    <div class="faixa obesidade-3"></div>
+
+                </div>
+
+                <!-- Valores de referência -->
+                <div class="escala-valores">
+                    <span>18,5</span>
+                    <span>25</span>
+                    <span>30</span>
+                    <span>35</span>
+                    <span>40</span>
+                </div>
+
+            </div>
+
+            <!-- Resumo das informações -->
+            <div class="resumo">
+
+                <div>
+                    <p>Peso informado</p>
+                    <h4 id="peso-informado">-- kg</h4>
+                </div>
+
+                <div>
+                    <p>Altura informada</p>
+                    <h4 id="altura-informada">-- m</h4>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Informações sobre o IMC -->
+        <section class="card sobre-imc">
+
+            <h2>O que é IMC?</h2>
+
+            <p>
+                O Índice de Massa Corporal é um indicador
+                que relaciona peso e altura. É uma referência
+                para adultos e não substitui uma avaliação
+                profissional.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>
+            &copy; 2026 RanierFit |
+            Desenvolvido por Nicolas Ranier
+        </p>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>
